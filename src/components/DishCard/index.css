@@ -1,0 +1,77 @@
+.dish-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-name {
+  font-family: "sans-serif";
+  font-size: 18px;
+  font-weight: bold;
+}
+.dish-desc {
+  color: #998e8d;
+  font-size: 12px;
+  text-align: left;
+  margin-top: 4px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+.ingredient-heading {
+  color: #dba423;
+  font-family: "sens-serif";
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn-and-image {
+  position: relative;
+  height: 100px;
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 4px;
+}
+.dish-image {
+  position: absolute;
+  right: 10px;
+  bottom: 30px;
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0px;
+}
+.btn-img {
+  position: absolute;
+  right: 16px;
+  bottom: 0px;
+  margin-bottom: 20px;
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  margin-left: 8px;
+}
+.add-btn {
+  color: #227d3c;
+  padding: 4px 18px;
+}
+.remove-btn {
+  color: #dba423;
+  font-size: 14px;
+  padding: 4px 10px;
+}

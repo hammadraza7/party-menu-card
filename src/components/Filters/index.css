@@ -1,0 +1,62 @@
+.category-tab-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "Arial";
+}
+.tab-item {
+  list-style-type: none;
+}
+.tab-btn {
+  padding: 4px 8px;
+  text-align: center;
+  border: 1px solid #6c8071;
+  border-radius: 4px;
+  color: #171a17;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+}
+.active-tab {
+  background-color: #f5ac1b;
+  border: none;
+  font-weight: bold;
+  color: white;
+}
+.input-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input {
+  border-radius: 8px;
+  padding: 12px 8px;
+  border: 1px solid #8a8274;
+  width: 90%;
+  font-size: 16px;
+}
+.input::placeholder {
+  font-size: 16px;
+  padding-left: 10px;
+  color: #8a8274;
+  font-family: "sans-serief";
+}
+.meal-and-checkbox-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-item-count {
+  font-size: 16px;
+  font-weight: 500;
+}
+.label-checkbox {
+  font-size: 16px;
+  font-weight: bold;
+  color: green;
+}

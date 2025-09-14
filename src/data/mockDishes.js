@@ -1,0 +1,142 @@
+const mockDishes = [
+  {
+    id: 1,
+    name: "Kadhai Paneer 1",
+    description:
+      "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
+    image: "/images/kadai-paneer.jpeg",
+    mealType: "MAIN COURSE",
+    type: "VEG",
+    ingredients: [
+      { name: "Paneer", quantity: "200g" },
+      { name: "Onion", quantity: "2 large" },
+      { name: "Capsicum", quantity: "1 large" },
+      { name: "Tomato Puree", quantity: "1 cup" },
+    ],
+  },
+  {
+    id: 2,
+    name: "Chicken Tikka",
+    description:
+      "Chunks of chicken marinated in spices and grilled to perfection.",
+    image: "/images/chicken-tikka.jpg",
+    mealType: "STARTER",
+    type: "NON-VEG",
+    ingredients: [
+      { name: "Chicken", quantity: "300g" },
+      { name: "Yogurt", quantity: "1/2 cup" },
+      { name: "Spices", quantity: "varied" },
+      { name: "Lemon Juice", quantity: "1 tbsp" },
+    ],
+  },
+  {
+    id: 3,
+    name: "Spring Rolls",
+    description:
+      "Crispy rolls filled with vegetables, served with spicy sauce.",
+    image: "/images/spring-rolls.jpg",
+    mealType: "STARTER",
+    type: "VEG",
+    ingredients: [
+      { name: "Cabbage", quantity: "1 cup" },
+      { name: "Carrot", quantity: "1/2 cup" },
+      { name: "Spring Roll Sheets", quantity: "4 pcs" },
+      { name: "Soy Sauce", quantity: "1 tbsp" },
+    ],
+  },
+  {
+    id: 4,
+    name: "Butter Chicken",
+    description: "Creamy tomato-based curry with marinated chicken pieces.",
+    image: "/images/butter-chicken.jpg",
+    mealType: "MAIN COURSE",
+    type: "NON-VEG",
+    ingredients: [
+      { name: "Chicken", quantity: "300g" },
+      { name: "Tomato", quantity: "2 cups" },
+      { name: "Butter", quantity: "50g" },
+      { name: "Cream", quantity: "1/4 cup" },
+    ],
+  },
+  {
+    id: 5,
+    name: "Gulab Jamun",
+    description: "Soft fried dough balls soaked in rose-flavored sugar syrup.",
+    image: "/images/gulab-jamun-.jpg",
+    mealType: "DESERT",
+    type: "VEG",
+    ingredients: [
+      { name: "Khoya", quantity: "200g" },
+      { name: "Sugar Syrup", quantity: "1 cup" },
+      { name: "Cardamom", quantity: "1 tsp" },
+    ],
+  },
+  {
+    id: 6,
+    name: "Brownie with Ice Cream",
+    description: "Warm chocolate brownie served with vanilla ice cream.",
+    image: "/images/browine-icecream.jpg",
+    mealType: "DESERT",
+    type: "VEG",
+    ingredients: [
+      { name: "Brownie", quantity: "1 piece" },
+      { name: "Vanilla Ice Cream", quantity: "1 scoop" },
+      { name: "Chocolate Syrup", quantity: "1 tbsp" },
+    ],
+  },
+  {
+    id: 7,
+    name: "Jeera Rice",
+    description: "Basmati rice tempered with cumin seeds and ghee.",
+    image: "/images/jeera-rice.jpg",
+    mealType: "SIDES",
+    type: "VEG",
+    ingredients: [
+      { name: "Basmati Rice", quantity: "1 cup" },
+      { name: "Cumin Seeds", quantity: "1 tsp" },
+      { name: "Ghee", quantity: "1 tbsp" },
+    ],
+  },
+  {
+    id: 8,
+    name: "Egg Fried Rice",
+    description: "Fried rice tossed with scrambled eggs and vegetables.",
+    image: "/images/egg-fried-rice.jpg",
+    mealType: "SIDES",
+    type: "NON-VEG",
+    ingredients: [
+      { name: "Rice", quantity: "1 cup" },
+      { name: "Eggs", quantity: "2" },
+      { name: "Soy Sauce", quantity: "1 tbsp" },
+      { name: "Vegetables", quantity: "1/2 cup" },
+    ],
+  },
+  {
+    id: 9,
+    name: "Choco Lava Cake",
+    description: "Molten chocolate cake with gooey center.",
+    image: "/images/choco-lava-cake.jpg",
+    mealType: "DESERT",
+    type: "VEG",
+    ingredients: [
+      { name: "Chocolate", quantity: "100g" },
+      { name: "Flour", quantity: "1/2 cup" },
+      { name: "Butter", quantity: "50g" },
+    ],
+  },
+  {
+    id: 10,
+    name: "Fish Fingers",
+    description: "Crispy fried fish sticks served with tartar sauce.",
+    image: "/images/fish-finger.jpg",
+    mealType: "STARTER",
+    type: "NON-VEG",
+    ingredients: [
+      { name: "Fish Fillet", quantity: "200g" },
+      { name: "Breadcrumbs", quantity: "1 cup" },
+      { name: "Egg", quantity: "1" },
+    ],
+  },
+];
+
+export default mockDishes;
